@@ -1,19 +1,34 @@
-## 你好呀，我是落尘 · Yukitsune
+## Hi, I'm Luochen / Yukitsune (・ω・)ノ
 
-我很喜欢动画里这种小细节。
+> I work on open-source projects for the love of it, and I enjoy tinkering with MMD and virtual character animation.
 
-有人在背后喊了她一声，她马上就回头了。把「回头」往后挪几帧，怎么突然就有点不情愿了（
-
-我在做 [**MikuDance Advance（MDA）**](https://github.com/luochenYukitsune/miku-dance-advance)，想让做 MMD 动画的人能在时间轴上来回试这几帧，直到「嗯，就是这个感觉」。
-
-可要是把她放进游戏里呢？玩家什么时候喊她，我可没法提前在时间轴上打个关键帧。
-
-这也是我做 [**Yukiori（雪织）**](https://github.com/luochenYukitsune/miku-dance-advance/issues/65) 的原因。现在，驱动 MDA 里角色的那套代码，离开编辑器也能跑了。
-
-我想一边用它把 MDA 做得更顺手，一边让其他开发者也能拿它做自己的游戏。我希望有一天，雪织能成为一套以虚拟角色为核心的游戏引擎。
-
-做这些纯粹是因为喜欢。能开源给大家一起用，哪天再碰巧刷到一部用 MDA 做的动画，我应该会开心很久。
+Welcome! I'm [@luochenYukitsune](https://github.com/luochenYukitsune). I like making things related to virtual character animation and sharing what I build as open source—partly for fun, and hopefully to help others who share the same interests.
 
 ---
 
-**Hi, I’m Yukitsune.** I make open-source tools for character animation. Someone calls her name. She turns around. Give her a few extra frames and suddenly she seems reluctant. I’m building **MDA** so animators can fine-tune that pause, and **Yukiori** so a player can be the one to call her name.
+### Why am I working on two things at once?
+
+I'm currently working on **MikuDance Advance (MDA)** and **Yukiori**. They sound like two projects, but I see them as two sides of the same idea:
+
+While building **MDA** for creators, I also need a foundation for character animation. Instead of keeping that foundation inside a single tool, I'm organizing it into **Yukiori** so other developers can use it too. For now, both live in the same repository. In the long run, I hope Yukiori can grow into a modular game engine centered on virtual characters.
+
+```text
+miku-dance-advance (currently sharing one repository)
+├── For creators   ── MikuDance Advance (MDA)
+└── For developers ── Yukiori
+    ├── Shared foundations for character animation
+    └── Long-term goal: a modular game engine for virtual characters
+```
+
+---
+
+### Links
+
+| Where to go | What's there |
+| :--- | :--- |
+| [miku-dance-advance](https://github.com/luochenYukitsune/miku-dance-advance) | The main repository, currently home to both MDA and Yukiori |
+| [Yukiori roadmap #65](https://github.com/luochenYukitsune/miku-dance-advance/issues/65) | The roadmap for Yukiori |
+
+---
+
+If you like MMD or virtual character animation too, feel free to look around and share your ideas. I'm always happy to meet people with similar interests!
